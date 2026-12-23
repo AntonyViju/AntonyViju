@@ -1,0 +1,878 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-23T08:10:00Z"
+ },
+ "title": "Pet and logo directions",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 900,
+   "h": 2920,
+   "title": "Direction 1: Lopple",
+   "is_interactive": true
+  },
+  "Direction2.dc.html": {
+   "x": 980,
+   "y": 0,
+   "w": 900,
+   "h": 2920,
+   "title": "Direction 2: Humbalo",
+   "is_interactive": true
+  },
+  "Direction3.dc.html": {
+   "x": 1960,
+   "y": 0,
+   "w": 900,
+   "h": 2920,
+   "title": "Direction 3: Tuckaroo",
+   "is_interactive": true
+  },
+  "New1-Capling.dc.html": {
+   "x": 0,
+   "y": -3740,
+   "w": 900,
+   "h": 3110,
+   "title": "New direction 1: Capling",
+   "is_interactive": true
+  },
+  "New2-Dozzo.dc.html": {
+   "x": 980,
+   "y": -3740,
+   "w": 900,
+   "h": 3110,
+   "title": "New direction 2: Dozzo",
+   "is_interactive": true
+  },
+  "New3-Woolby.dc.html": {
+   "x": 1960,
+   "y": -3740,
+   "w": 900,
+   "h": 3110,
+   "title": "New direction 3: Woolby",
+   "is_interactive": true
+  },
+  "StyleA-Capling.dc.html": {
+   "x": 3200,
+   "y": -3740,
+   "w": 390,
+   "h": 844,
+   "title": "Style A, main screen with Capling",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleA-Dozzo.dc.html": {
+   "x": 3670,
+   "y": -3740,
+   "w": 390,
+   "h": 844,
+   "title": "Style A, main screen with Dozzo",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleA-Woolby.dc.html": {
+   "x": 4140,
+   "y": -3740,
+   "w": 390,
+   "h": 844,
+   "title": "Style A, main screen with Woolby",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleB-Capling.dc.html": {
+   "x": 3200,
+   "y": -2650,
+   "w": 390,
+   "h": 844,
+   "title": "Style B, main screen with Capling",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleB-Dozzo.dc.html": {
+   "x": 3670,
+   "y": -2650,
+   "w": 390,
+   "h": 844,
+   "title": "Style B, main screen with Dozzo",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleB-Woolby.dc.html": {
+   "x": 4140,
+   "y": -2650,
+   "w": 390,
+   "h": 844,
+   "title": "Style B, main screen with Woolby",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleC-Capling.dc.html": {
+   "x": 3200,
+   "y": -1560,
+   "w": 390,
+   "h": 844,
+   "title": "Style C, main screen with Capling",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleC-Dozzo.dc.html": {
+   "x": 3670,
+   "y": -1560,
+   "w": 390,
+   "h": 844,
+   "title": "Style C, main screen with Dozzo",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleC-Woolby.dc.html": {
+   "x": 4140,
+   "y": -1560,
+   "w": 390,
+   "h": 844,
+   "title": "Style C, main screen with Woolby",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleD-Capling.dc.html": {
+   "x": 4830,
+   "y": -3740,
+   "w": 390,
+   "h": 844,
+   "title": "Style D, main screen with Capling",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleD-Dozzo.dc.html": {
+   "x": 5300,
+   "y": -3740,
+   "w": 390,
+   "h": 844,
+   "title": "Style D, main screen with Dozzo",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleD-Woolby.dc.html": {
+   "x": 5770,
+   "y": -3740,
+   "w": 390,
+   "h": 844,
+   "title": "Style D, main screen with Woolby",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleE-Capling.dc.html": {
+   "x": 4830,
+   "y": -2650,
+   "w": 390,
+   "h": 844,
+   "title": "Style E, main screen with Capling",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleE-Dozzo.dc.html": {
+   "x": 5300,
+   "y": -2650,
+   "w": 390,
+   "h": 844,
+   "title": "Style E, main screen with Dozzo",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleE-Woolby.dc.html": {
+   "x": 5770,
+   "y": -2650,
+   "w": 390,
+   "h": 844,
+   "title": "Style E, main screen with Woolby",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleF-Capling.dc.html": {
+   "x": 4830,
+   "y": -1560,
+   "w": 390,
+   "h": 844,
+   "title": "Style F, main screen with Capling",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleF-Dozzo.dc.html": {
+   "x": 5300,
+   "y": -1560,
+   "w": 390,
+   "h": 844,
+   "title": "Style F, main screen with Dozzo",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "StyleF-Woolby.dc.html": {
+   "x": 5770,
+   "y": -1560,
+   "w": 390,
+   "h": 844,
+   "title": "Style F, main screen with Woolby",
+   "is_interactive": true,
+   "radius": 36
+  },
+  "Prototype.dc.html": {
+   "x": 6700,
+   "y": -3740,
+   "w": 390,
+   "h": 844,
+   "title": "Cosykin, clickable prototype",
+   "radius": 36,
+   "is_interactive": true
+  },
+  "Friend.dc.html": {
+   "x": 7170,
+   "y": -3740,
+   "w": 400,
+   "h": 369,
+   "title": "The friend, used on every screen",
+   "radius": 0
+  },
+  "Room1-Welcome.dc.html": {
+   "x": 6700,
+   "y": -2320,
+   "w": 390,
+   "h": 844,
+   "title": "Welcome",
+   "radius": 36
+  },
+  "Room1-SignIn.dc.html": {
+   "x": 7170,
+   "y": -2320,
+   "w": 390,
+   "h": 844,
+   "title": "Welcome, sign-in open",
+   "radius": 36
+  },
+  "Room1-Loading.dc.html": {
+   "x": 7640,
+   "y": -2320,
+   "w": 390,
+   "h": 844,
+   "title": "Signing in",
+   "radius": 36
+  },
+  "Room1-Hello.dc.html": {
+   "x": 8110,
+   "y": -2320,
+   "w": 390,
+   "h": 844,
+   "title": "Hello from all three",
+   "radius": 36
+  },
+  "Room1-EmptyRoom.dc.html": {
+   "x": 8580,
+   "y": -2320,
+   "w": 390,
+   "h": 844,
+   "title": "An empty room and a box",
+   "radius": 36
+  },
+  "Room2-Name.dc.html": {
+   "x": 6700,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "Your name",
+   "radius": 36
+  },
+  "Room2-About.dc.html": {
+   "x": 7170,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "A little about you",
+   "radius": 36
+  },
+  "Room2-Birthday.dc.html": {
+   "x": 7640,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "Birthday wheel open",
+   "radius": 36
+  },
+  "Room2-Question1.dc.html": {
+   "x": 8110,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "Question 1",
+   "radius": 36
+  },
+  "Room2-Question2.dc.html": {
+   "x": 8580,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "Question 2",
+   "radius": 36
+  },
+  "Room2-Question3.dc.html": {
+   "x": 9050,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "Question 3",
+   "radius": 36
+  },
+  "Room2-Portrait.dc.html": {
+   "x": 9520,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "What we noticed",
+   "radius": 36
+  },
+  "Room2-YourDays.dc.html": {
+   "x": 9990,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "Your days",
+   "radius": 36
+  },
+  "Room2-OneLastThing.dc.html": {
+   "x": 10460,
+   "y": -900,
+   "w": 390,
+   "h": 844,
+   "title": "One last thing",
+   "radius": 36
+  },
+  "Room3-OpenBox.dc.html": {
+   "x": 6700,
+   "y": 520,
+   "w": 390,
+   "h": 844,
+   "title": "Opening the box",
+   "radius": 36
+  },
+  "Room3-Choose.dc.html": {
+   "x": 7170,
+   "y": 520,
+   "w": 390,
+   "h": 844,
+   "title": "Choose your friend",
+   "radius": 36
+  },
+  "Room3-About-Friend.dc.html": {
+   "x": 7640,
+   "y": 520,
+   "w": 390,
+   "h": 844,
+   "title": "About your friend",
+   "radius": 36
+  },
+  "Room3-FirstCall.dc.html": {
+   "x": 8110,
+   "y": 520,
+   "w": 390,
+   "h": 844,
+   "title": "The first call",
+   "radius": 36
+  },
+  "Room4-Today.dc.html": {
+   "x": 6700,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "Today",
+   "radius": 36
+  },
+  "Room4-Talk-Speaking.dc.html": {
+   "x": 7170,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "Talk: your friend speaks",
+   "radius": 36
+  },
+  "Room4-Talk-Listening.dc.html": {
+   "x": 7640,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "Talk: your turn, no rush",
+   "radius": 36
+  },
+  "Room4-AfterCall.dc.html": {
+   "x": 8110,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "After the call",
+   "radius": 36
+  },
+  "Room4-Write.dc.html": {
+   "x": 8580,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "Write",
+   "radius": 36
+  },
+  "Room4-GoodThing.dc.html": {
+   "x": 9050,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "One good thing",
+   "radius": 36
+  },
+  "Room4-GoodThing-Saved.dc.html": {
+   "x": 9520,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "One good thing, saved",
+   "radius": 36
+  },
+  "Room4-Diary.dc.html": {
+   "x": 9990,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "Your diary",
+   "radius": 36
+  },
+  "Room4-DiaryPage.dc.html": {
+   "x": 10460,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "One day in the diary",
+   "radius": 36
+  },
+  "Room5-You.dc.html": {
+   "x": 6700,
+   "y": 3360,
+   "w": 390,
+   "h": 844,
+   "title": "You",
+   "radius": 36
+  },
+  "Room5-Remembers.dc.html": {
+   "x": 7170,
+   "y": 3360,
+   "w": 390,
+   "h": 844,
+   "title": "What your friend remembers",
+   "radius": 36
+  },
+  "Room5-SayingHello.dc.html": {
+   "x": 7640,
+   "y": 3360,
+   "w": 390,
+   "h": 844,
+   "title": "Saying hello",
+   "radius": 36
+  },
+  "Room5-Price.dc.html": {
+   "x": 8110,
+   "y": 3360,
+   "w": 390,
+   "h": 844,
+   "title": "Price",
+   "radius": 36
+  },
+  "Room5-RealPerson.dc.html": {
+   "x": 8580,
+   "y": 3360,
+   "w": 390,
+   "h": 844,
+   "title": "Talk to a person",
+   "radius": 36
+  },
+  "Room5-Offline.dc.html": {
+   "x": 9050,
+   "y": 3360,
+   "w": 390,
+   "h": 844,
+   "title": "Without internet",
+   "radius": 36
+  },
+  "Room6-Today-Dozzo.dc.html": {
+   "x": 6700,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Today with Dozzo",
+   "radius": 36
+  },
+  "Room6-Talk-Dozzo.dc.html": {
+   "x": 7170,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Talk with Dozzo",
+   "radius": 36
+  },
+  "Room6-Write-Dozzo.dc.html": {
+   "x": 7640,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Write with Dozzo",
+   "radius": 36
+  },
+  "Room6-Diary-Dozzo.dc.html": {
+   "x": 8110,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Your diary with Dozzo",
+   "radius": 36
+  },
+  "Room6-Today-Woolby.dc.html": {
+   "x": 8580,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Today with Woolby",
+   "radius": 36
+  },
+  "Room6-Talk-Woolby.dc.html": {
+   "x": 9050,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Talk with Woolby",
+   "radius": 36
+  },
+  "Room6-Write-Woolby.dc.html": {
+   "x": 9520,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Write with Woolby",
+   "radius": 36
+  },
+  "Room6-Diary-Woolby.dc.html": {
+   "x": 9990,
+   "y": 4780,
+   "w": 390,
+   "h": 844,
+   "title": "Your diary with Woolby",
+   "radius": 36
+  },
+  "Logo1-Window.dc.html": {
+   "x": 7800,
+   "y": -3740,
+   "w": 800,
+   "h": 1060,
+   "title": "Logo 1: At the window",
+   "radius": 0
+  },
+  "Logo2-Hat.dc.html": {
+   "x": 8680,
+   "y": -3740,
+   "w": 800,
+   "h": 1060,
+   "title": "Logo 2: The cosy house",
+   "radius": 0
+  },
+  "Logo3-Hug.dc.html": {
+   "x": 9560,
+   "y": -3740,
+   "w": 800,
+   "h": 1060,
+   "title": "Logo 3: The hug",
+   "radius": 0
+  }
+ },
+ "order": [
+  "New1-Capling.dc.html",
+  "New2-Dozzo.dc.html",
+  "New3-Woolby.dc.html",
+  "Main.dc.html",
+  "Direction2.dc.html",
+  "Direction3.dc.html",
+  "StyleA-Capling.dc.html",
+  "StyleA-Dozzo.dc.html",
+  "StyleA-Woolby.dc.html",
+  "StyleB-Capling.dc.html",
+  "StyleB-Dozzo.dc.html",
+  "StyleB-Woolby.dc.html",
+  "StyleC-Capling.dc.html",
+  "StyleC-Dozzo.dc.html",
+  "StyleC-Woolby.dc.html",
+  "StyleD-Capling.dc.html",
+  "StyleD-Dozzo.dc.html",
+  "StyleD-Woolby.dc.html",
+  "StyleE-Capling.dc.html",
+  "StyleE-Dozzo.dc.html",
+  "StyleE-Woolby.dc.html",
+  "StyleF-Capling.dc.html",
+  "StyleF-Dozzo.dc.html",
+  "StyleF-Woolby.dc.html",
+  "Prototype.dc.html",
+  "Friend.dc.html",
+  "Room1-Welcome.dc.html",
+  "Room1-SignIn.dc.html",
+  "Room1-Loading.dc.html",
+  "Room1-Hello.dc.html",
+  "Room1-EmptyRoom.dc.html",
+  "Room2-Name.dc.html",
+  "Room2-About.dc.html",
+  "Room2-Birthday.dc.html",
+  "Room2-Question1.dc.html",
+  "Room2-Question2.dc.html",
+  "Room2-Question3.dc.html",
+  "Room2-Portrait.dc.html",
+  "Room2-YourDays.dc.html",
+  "Room2-OneLastThing.dc.html",
+  "Room3-OpenBox.dc.html",
+  "Room3-Choose.dc.html",
+  "Room3-About-Friend.dc.html",
+  "Room3-FirstCall.dc.html",
+  "Room4-Today.dc.html",
+  "Room4-Talk-Speaking.dc.html",
+  "Room4-Talk-Listening.dc.html",
+  "Room4-AfterCall.dc.html",
+  "Room4-Write.dc.html",
+  "Room4-GoodThing.dc.html",
+  "Room4-GoodThing-Saved.dc.html",
+  "Room4-Diary.dc.html",
+  "Room4-DiaryPage.dc.html",
+  "Room5-You.dc.html",
+  "Room5-Remembers.dc.html",
+  "Room5-SayingHello.dc.html",
+  "Room5-Price.dc.html",
+  "Room5-RealPerson.dc.html",
+  "Room5-Offline.dc.html",
+  "Room6-Today-Dozzo.dc.html",
+  "Room6-Talk-Dozzo.dc.html",
+  "Room6-Write-Dozzo.dc.html",
+  "Room6-Diary-Dozzo.dc.html",
+  "Room6-Today-Woolby.dc.html",
+  "Room6-Talk-Woolby.dc.html",
+  "Room6-Write-Woolby.dc.html",
+  "Room6-Diary-Woolby.dc.html",
+  "Logo1-Window.dc.html",
+  "Logo2-Hat.dc.html",
+  "Logo3-Hug.dc.html"
+ ],
+ "notes": {
+  "styleA": {
+   "x": 3200,
+   "y": -3980,
+   "text": "Style A: Calm garden",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "styleB": {
+   "x": 3200,
+   "y": -2890,
+   "text": "Style B: Bold blocks",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "styleC": {
+   "x": 3200,
+   "y": -1800,
+   "text": "Style C: Scrapbook",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "new-round": {
+   "x": 0,
+   "y": -3980,
+   "text": "New directions: characters with hands and legs",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "old-round": {
+   "x": 0,
+   "y": -240,
+   "text": "First round (set aside)",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "styleD": {
+   "x": 4830,
+   "y": -3980,
+   "text": "Style D: Little room",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "styleE": {
+   "x": 4830,
+   "y": -2890,
+   "text": "Style E: Toy console",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "styleF": {
+   "x": 4830,
+   "y": -1800,
+   "text": "Style F: Comic strip",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "lrTap": {
+   "x": 6700,
+   "y": -3980,
+   "text": "Cosykin prototype",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "lrHow": {
+   "x": 7170,
+   "y": -3330,
+   "w": 400,
+   "text": "Press Play on the phone, then tap. Start with Get started. Tap your friend any time and it laughs. \"Maya\" and the interview are made-up examples.",
+   "fill": "orange"
+  },
+  "lr1": {
+   "x": 6700,
+   "y": -2560,
+   "text": "1. Coming in",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "fxLoading": {
+   "x": 7640,
+   "y": -1446,
+   "w": 390,
+   "text": "Fix: \"takes a while to load\" (1 Jul 2026). Their loading was 11 seconds of black. Ours says what is happening, and has a way past.",
+   "fill": "green"
+  },
+  "fxHello": {
+   "x": 8110,
+   "y": -1446,
+   "w": 390,
+   "text": "Fix: you met nobody for almost 3 minutes. Here you meet all three on the first screen.",
+   "fill": "green"
+  },
+  "lr2": {
+   "x": 6700,
+   "y": -1140,
+   "text": "2. A few questions, and the room fills up",
+   "kind": "title1",
+   "maxW": 4150
+  },
+  "fxName": {
+   "x": 6700,
+   "y": -26,
+   "w": 390,
+   "text": "Fix: it \"couldn’t really say my name right\" (29 Sep 2026). You write how it sounds, and hear it back.",
+   "fill": "green"
+  },
+  "fxQuestion1": {
+   "x": 8110,
+   "y": -26,
+   "w": 390,
+   "text": "Three questions, not six. The app can ask the rest later, in conversation.",
+   "fill": "orange"
+  },
+  "lr3": {
+   "x": 6700,
+   "y": 280,
+   "text": "3. Meeting your friend",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "fxAboutFriend": {
+   "x": 7640,
+   "y": 1394,
+   "w": 390,
+   "text": "Fix: the voice changed after setup, \"immediately a dealbreaker\" (18 Nov 2026). The voice you hear here is the one you keep.",
+   "fill": "green"
+  },
+  "lr4": {
+   "x": 6700,
+   "y": 1700,
+   "text": "4. Every day",
+   "kind": "title1",
+   "maxW": 4150
+  },
+  "fxTalkSpeaking": {
+   "x": 7170,
+   "y": 2814,
+   "w": 390,
+   "text": "Fix: \"completely ignores in phone calls\" (1 Jul 2026). Your words show on screen, and you can jump in.",
+   "fill": "green"
+  },
+  "fxTalkListening": {
+   "x": 7640,
+   "y": 2814,
+   "w": 390,
+   "text": "Fix: \"it keeps interrupting me while I talk\" (30 Jul 2025). It waits until you say you’ve finished.",
+   "fill": "green"
+  },
+  "fxAfterCall": {
+   "x": 8110,
+   "y": 2814,
+   "w": 390,
+   "text": "Fix: \"asked for review before could try\" (27 Nov 2025). No rating request here, or anywhere.",
+   "fill": "green"
+  },
+  "fxWrite": {
+   "x": 8580,
+   "y": 2814,
+   "w": 390,
+   "text": "Fix: \"only like 20 messages\" (4 Dec 2025). No counter, and no price pop-up while you write.",
+   "fill": "green"
+  },
+  "lr5": {
+   "x": 6700,
+   "y": 3120,
+   "text": "5. Yours to control",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "fxSayingHello": {
+   "x": 7640,
+   "y": 4234,
+   "w": 390,
+   "text": "Fix: \"Promise to never leave me\" (23 May 2026). The app states what it will never say.",
+   "fill": "green"
+  },
+  "fxPrice": {
+   "x": 8110,
+   "y": 4234,
+   "w": 390,
+   "text": "Fix: 13 of the 19 unhappy reviews were about paying. Talking is free, with no limit. Confirmed by you on 23 December.",
+   "fill": "green"
+  },
+  "fxRealPerson": {
+   "x": 8580,
+   "y": 4234,
+   "w": 390,
+   "text": "Needs your decision: the helpline for each country, and the minimum age (16 is my placeholder).",
+   "fill": "orange"
+  },
+  "fxOffline": {
+   "x": 9050,
+   "y": 4234,
+   "w": 390,
+   "text": "Fix: \"half the features don’t work\" (13 Aug 2025). It says plainly what still works.",
+   "fill": "green"
+  },
+  "lr6": {
+   "x": 6700,
+   "y": 4540,
+   "text": "6. The same screens with Dozzo and Woolby",
+   "kind": "title1",
+   "maxW": 3680
+  },
+  "ckLogo": {
+   "x": 7800,
+   "y": -3980,
+   "text": "Cosykin logo: Logo 2 picked",
+   "kind": "title1",
+   "maxW": 2560
+  }
+ },
+ "designSystems": []
+}
