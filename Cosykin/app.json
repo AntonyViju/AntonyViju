@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Cosykin",
+    "slug": "cosykin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#1C0E24",
+    "platforms": ["ios", "web"],
+    "ios": { "supportsTablet": false },
+    "web": { "favicon": "./assets/favicon.png" },
+    "plugins": [["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 220, "backgroundColor": "#1F5E63" }], "expo-font"]
+  }
+}
